@@ -1,0 +1,11 @@
+Aditix-OS/
+├── index.html          # Main desktop UI
+├── login.html          # Login screen
+├── style.css           # UI styles
+├── script.js           # OS logic
+├── env.js              # Firebase config
+├── apps/               # All iframe app loaders
+├── assets/             # Icons, splash, wallpaper
+├── firebase.json       # Firebase config
+├── manifest.json       # Web app metadata
+└── service-worker.js   # (optional) Offline support
